@@ -2,7 +2,7 @@
 Synthetic Validation: System A vs System B
 
 Reproduces Section 7 of:
-    Dalal (2026), "Perception Debt: A Safety-Centric Theory of
+    Dholakia (2026), "Perception Debt: A Safety-Centric Theory of
     Accumulated Perceptual Error"
 
 Two systems with identical per-frame perception error (1.0 cm)

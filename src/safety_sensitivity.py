@@ -6,7 +6,7 @@ Computes omega(t) = omega_p(t) * omega_c(t) * omega_e(t)
 Each component is derived from measurable system properties,
 not assumed or tuned.
 
-Reference: Dalal (2026), Section 3.4
+Reference: Dholakia (2026), Section 3.4
 """
 
 import numpy as np

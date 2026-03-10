@@ -2,7 +2,7 @@
 Perception Debt: Core Tracker
 
 Reference implementation for the Perception Debt framework.
-See: Dalal (2026), "Perception Debt: A Safety-Centric Theory of
+See: Dholakia (2026), "Perception Debt: A Safety-Centric Theory of
 Accumulated Perceptual Error"
 
 Usage:

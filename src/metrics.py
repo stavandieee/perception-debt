@@ -3,7 +3,7 @@ Perception Debt Metrics
 
 Runtime-monitorable safety metrics derived from the Perception Debt framework.
 
-Reference: Dalal (2026), Section 5
+Reference: Dholakia (2026), Section 5
 """
 
 import numpy as np

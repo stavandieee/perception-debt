@@ -139,16 +139,16 @@ The framework is designed to be system-agnostic. To apply it to your robot:
 
 This framework is part of a broader research program on safety for embodied AI:
 
-- **TRiX** (Dalal et al., 2025): Neuro-symbolic safety governors for foundation model agents in robotic disassembly. *Nature Machine Intelligence* (submitted).
-- **Silent VIO Failure** (Dalal, 2026): Safety-aware evaluation of visual-inertial odometry via SESR and CSE metrics.
-- **OVAC** (Dalal, 2026): Open-vocabulary aerial perception via student-teacher distillation.
+- **TRiX** (Dholakia et al., 2025): Neuro-symbolic safety governors for foundation model agents in robotic disassembly. *Nature Machine Intelligence* (submitted).
+- **Silent VIO Failure** (Dholakia, 2026): Safety-aware evaluation of visual-inertial odometry via SESR and CSE metrics.
+- **OVAC** (Dholakia, 2026): Open-vocabulary aerial perception via student-teacher distillation.
 
 ## Citation
 
 ```bibtex
-@article{dalal2026perception,
+@article{dholakia2026perception,
   title={Perception Debt: A Safety-Centric Theory of Accumulated Perceptual Error},
-  author={Dalal, Stavan},
+  author={Dholakia, Stavan},
   journal={arXiv preprint arXiv:2026.XXXXX},
   year={2026}
 }

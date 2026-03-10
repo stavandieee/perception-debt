@@ -6,7 +6,7 @@ architectural properties of the perception-planning-control pipeline.
 
 r(t) = r_est + r_plan + r_ctrl
 
-Reference: Dalal (2026), Section 4.1
+Reference: Dholakia (2026), Section 4.1
 """
 
 import numpy as np
