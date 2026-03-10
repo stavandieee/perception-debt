@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.eggs/
+figures/output/
+*.png
+*.pdf
+!README.md
+.DS_Store
