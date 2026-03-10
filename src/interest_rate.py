@@ -97,7 +97,7 @@ WAREHOUSE_MOBILE_MANIPULATOR = PipelineArchitecture(
     estimation_rate_hz=30.0,
     planning_horizon_s=1.0,
     replan_interval_s=0.5,
-    planner_jacobian_norm=1.0,
+    planner_jacobian_norm=0.015,
     integral_gain=0.01,
 )
 
@@ -106,7 +106,7 @@ REACTIVE_DRONE = PipelineArchitecture(
     estimation_rate_hz=200.0,
     planning_horizon_s=0.2,
     replan_interval_s=0.05,
-    planner_jacobian_norm=0.5,
+    planner_jacobian_norm=0.01,
     integral_gain=0.0,
 )
 
@@ -115,7 +115,7 @@ UNDERWATER_ROV = PipelineArchitecture(
     estimation_rate_hz=15.0,
     planning_horizon_s=3.0,
     replan_interval_s=2.0,
-    planner_jacobian_norm=1.5,
+    planner_jacobian_norm=0.015,
     integral_gain=0.02,
 )
 

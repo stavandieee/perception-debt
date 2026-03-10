@@ -75,24 +75,37 @@ print(f"Peak Debt Rate: {report['peak_debt_rate']:.3f} cm·s/s")
 perception-debt/
 ├── src/
 │   ├── perception_debt.py       # Core PerceptionDebtTracker class
-│   ├── interest_rate.py         # Interest rate computation from architecture
+│   ├── interest_rate.py         # Interest rate from architecture (4 archetypes)
 │   ├── safety_sensitivity.py    # Safety sensitivity function components
 │   └── metrics.py               # DMR, time-to-default, debt rate
 ├── examples/
-│   ├── synthetic_validation.py  # Paper Section 7: System A vs System B
-│   ├── warehouse_navigation.py  # Warehouse robot debt analysis
-│   ├── vio_debt_analysis.py     # VIO drift → perception debt
-│   └── open_vocab_detection.py  # Detection debt from misclassification
+│   ├── synthetic_validation.py  # Paper Section 5: System A vs System B (Table 2, Figure 2)
+│   ├── architecture_walkthrough.py  # Concrete VIO→MPC→PID pipeline analysis
+│   ├── warehouse_navigation.py  # 8-hour shift DMR analysis with/without relocalization
+│   ├── vio_debt_analysis.py     # 4 deployment scenarios: warehouse, ROV, AR, drone
+│   └── open_vocab_detection.py  # Detection debt: 94% mAP ≠ 94% world model accuracy
 ├── figures/
+│   ├── paper/                   # Pre-generated paper figures (PNG + PDF)
 │   ├── generate_figure1.py      # Systems diagram
-│   └── generate_figure2.py      # Debt trajectory comparison plot
+│   └── generate_figure2.py      # Debt trajectory comparison
 ├── tests/
-│   ├── test_debt_tracker.py     # Unit tests for core tracker
-│   └── test_proposition1.py     # Validates Proposition 1 bound
+│   └── test_debt_tracker.py     # Unit tests
 ├── requirements.txt
 ├── LICENSE
 └── README.md
 ```
+
+## Paper Figures
+
+Pre-generated figures for the paper are in `figures/paper/`:
+
+**Figure 1: Perception-to-Safety Pipeline**
+![Figure 1](figures/paper/figure1_systems_diagram.png)
+*The safety sensitivity function ω(t) is derived from measurable Jacobians and gains along the perception-planning-control pipeline.*
+
+**Figure 2: Same Perception Error, Divergent Safety Outcomes**
+![Figure 2](figures/paper/figure2_debt_trajectories.png)
+*Two systems with identical per-frame perception error exhibit 10x difference in time-to-safety-violation due to pipeline coupling alone.*
 
 ## Reproducing Paper Results
 
@@ -109,6 +122,22 @@ This reproduces the core result: two systems with identical per-frame perception
 ```bash
 python figures/generate_figure1.py   # Systems diagram (Figure 1)
 python figures/generate_figure2.py   # Debt trajectory plot (Figure 2)
+```
+
+### Additional Numerical Examples
+
+```bash
+# Concrete VIO→MPC→PID architecture walkthrough with interest rate decomposition
+python examples/architecture_walkthrough.py
+
+# Full warehouse shift: DMR with and without relocalization
+python examples/warehouse_navigation.py
+
+# Four deployment scenarios: warehouse, ROV, AR headset, drone
+python examples/vio_debt_analysis.py
+
+# Open-vocabulary detection: 94% mAP ≠ 94% world model accuracy
+python examples/open_vocab_detection.py
 ```
 
 ### Run Tests

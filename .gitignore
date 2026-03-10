@@ -5,7 +5,4 @@ dist/
 build/
 .eggs/
 figures/output/
-*.png
-*.pdf
-!README.md
 .DS_Store
